@@ -2,7 +2,7 @@
 Minify and combine the content of the files (and the files in the groups) in "filesOrGroups"
 
 ## Methods
-This method is supported by both minifytools: **`$jsMinifyTool.toUrl() & $cssMinifyTool.toUrl()`** and has a few alternative signatures as you can see below. They all do the same thing, but the shorter ones use defaults for some of the attributes for convenience.
+This method is supported by both minify tools: **`$jsMinifyTool.toUrl() & $cssMinifyTool.toUrl()`** and has a few alternative signatures as you can see below. They all do the same thing, but the shorter ones use defaults for some of the attributes for convenience.
 
 `.toUrl(filesOrGroups)`<br>
 `.toUrl(filesOrGroups, host)`<br>
