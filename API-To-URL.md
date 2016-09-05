@@ -34,11 +34,6 @@ This method is supported by both minifytools: **`$jsMinifyTool.toUrl() & $cssMin
 <td>com.dotmarketing.beans.Host</td>
 <td>The host where the given files can be found. Use null to skip this parameter.</td>
 </tr>
-<tr>
-<td valign="top"><b>extraAttributes</b><br><i>optional</i></td>
-<td>String</td>
-<td>A string containing additional attributes that need to be added to the <link> tags, such as "media=print". Use null or "" to skip this parameter.</td>
-</tr>
 </table>
 
 ## Response
