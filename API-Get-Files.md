@@ -1,5 +1,5 @@
 ## Description
-Return a set of FileAsset objects that were added to any of the given groups.
+Get FileAsset objects that were added to any of the given groups.
 
 ## Methods
 This method is supported by both minifytools: **`$jsMinifyTool.getFiles() & $cssMinifyTool.getFiles()`**.
