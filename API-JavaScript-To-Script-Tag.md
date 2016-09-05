@@ -5,9 +5,10 @@ If in debug mode however it returns a set of script tags (one for each reference
 
 Important to know is that all relative references inside of the files (such as references to other JS files from within one of the JS files) will be relative from the location of the first file in "filesOrGroups". So do not mix files that are located in different folders.
 
+## Methods
+
 This method comes has a few alternative signatures as you can see below. They all do the same thing, but the shorter ones use defaults for some of the attributes for convience.
 
-## Methods
 `$jsMinifyTool.toScriptTag(filesOrGroups)`<br>
 `$jsMinifyTool.toScriptTag(filesOrGroups, host)`<br>
 `$jsMinifyTool.toScriptTag(filesOrGroups, domain)`<br>
