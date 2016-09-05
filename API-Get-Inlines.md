@@ -2,7 +2,7 @@
 Get a set of all inline code that was added to the given group.
 
 ## Methods
-This method is supported by both minifytools: **`$jsMinifyTool.getInlines() & $cssMinifyTool.getInlines()`**.
+This method is supported by both minify tools: **`$jsMinifyTool.getInlines() & $cssMinifyTool.getInlines()`**.
 
 `.getInlines(groups)`
 
