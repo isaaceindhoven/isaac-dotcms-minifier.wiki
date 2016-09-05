@@ -7,9 +7,10 @@ If "extraAttributes" is provided its value will be included inside the <link> ta
 
 Important to know is that all relative references inside of the files (such as references to images inside a CSS file) will be relative from the location of the first file in "filesOrGroups". So do not mix files that are located in different folders.
 
+## Methods
+
 This method comes has a few alternative signatures as you can see below. They all do the same thing, but the shorter ones use defaults for some of the attributes for convience.
 
-## Methods
 `$cssMinifyTool.toLinkTag(filesOrGroups)`<br>
 `$cssMinifyTool.toLinkTag(filesOrGroups, host)`<br>
 `$cssMinifyTool.toLinkTag(filesOrGroups, domain)`<br>
