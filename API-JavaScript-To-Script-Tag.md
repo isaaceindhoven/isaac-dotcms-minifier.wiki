@@ -36,12 +36,10 @@ This method comes has a few alternative signatures as you can see below. They al
 <td>The host where the given files can be found. Use null to skip this parameter.</td>
 </tr>
 <tr>
-<tr>
 <td valign="top"><b>cookieOptInLevel</b><br><i>optional</i></td>
 <td>String</td>
 <td>The cookie acceptance level that these JS files require to run. Use null or "" to skip this parameter.</td>
 </tr>
-<tr>
 </table>
 
 ## Response
