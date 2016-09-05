@@ -2,7 +2,7 @@
 Adds inline code to the given group.
 
 ## Methods
-This method is supported by both minifytools: **`$jsMinifyTool.addInlines() & $cssMinifyTool.addInlines()`**.
+This method is supported by both minify tools: **`$jsMinifyTool.addInlines() & $cssMinifyTool.addInlines()`**.
 
 `.addInlines(inlineCode, group)`
 
