@@ -19,6 +19,7 @@ This method is supported by both minifytools: **`$jsMinifyTool.addFiles() & $css
 <td>String</td>
 <td>The fileUris to add, separated by a comma. For instance: "/path/to/file.js,/path/to/another/file.js".</td>
 </tr>
+<tr>
 <td valign="top"><b>group</b><br><i>required</i></td>
 <td>String</td>
 <td>The group to add the file to.</td>
