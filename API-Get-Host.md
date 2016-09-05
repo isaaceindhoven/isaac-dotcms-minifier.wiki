@@ -2,7 +2,7 @@
 Get the host or the alias that has the given string as its hostName or Alias. 
 
 ## Methods
-This method is supported by both minifytools: **`$jsMinifyTool.getHost() & $cssMinifyTool.getHost()`** and is a convenience method to be used for all methods that take a Host object as their parameter.
+This method is supported by both minify tools: **`$jsMinifyTool.getHost() & $cssMinifyTool.getHost()`** and is a convenience method to be used for all methods that take a Host object as their parameter.
 
 `.getHost(hostNameOrAlias)`
 
