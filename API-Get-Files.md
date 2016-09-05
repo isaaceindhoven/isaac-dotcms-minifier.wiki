@@ -2,7 +2,7 @@
 Get FileAsset objects that were added to any of the given groups.
 
 ## Methods
-This method is supported by both minifytools: **`$jsMinifyTool.getFiles() & $cssMinifyTool.getFiles()`**.
+This method is supported by both minify tools: **`$jsMinifyTool.getFiles() & $cssMinifyTool.getFiles()`**.
 
 `.getFiles(groups)`
 
